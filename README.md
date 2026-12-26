@@ -1,14 +1,8 @@
-<p align="center">
-  <img src="assets/profile/typing-intro-spacer-v1.svg" alt="" width="680" />
+<p align="left">
+  <a href="https://cht.me/"><picture><source media="(max-width: 383px) and (prefers-color-scheme: dark)" srcset="assets/intro/intro-mini-dark.svg"><source media="(max-width: 383px)" srcset="assets/intro/intro-mini.svg"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/intro/intro-compact-dark.svg"><source media="(max-width: 760px)" srcset="assets/intro/intro-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro/intro-dark.svg"><img src="assets/intro/intro.svg" alt="I’m CHT, a product manager."></picture></a><br>
+  <picture><source media="(max-width: 383px) and (prefers-color-scheme: dark)" srcset="assets/intro/lead-mini-dark.svg"><source media="(max-width: 383px)" srcset="assets/intro/lead-mini.svg"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/intro/lead-compact-dark.svg"><source media="(max-width: 760px)" srcset="assets/intro/lead-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro/lead-dark.svg"><img src="assets/intro/lead.svg" alt="I build "></picture><a href="https://github.com/bycht/sleepclaw"><picture><source media="(max-width: 383px) and (prefers-color-scheme: dark)" srcset="assets/intro/sleepclaw-mini-dark.svg"><source media="(max-width: 383px)" srcset="assets/intro/sleepclaw-mini.svg"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/intro/sleepclaw-compact-dark.svg"><source media="(max-width: 760px)" srcset="assets/intro/sleepclaw-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro/sleepclaw-dark.svg"><img src="assets/intro/sleepclaw.svg" alt="SleepClaw"></picture></a><picture><source media="(max-width: 383px) and (prefers-color-scheme: dark)" srcset="assets/intro/and-mini-dark.svg"><source media="(max-width: 383px)" srcset="assets/intro/and-mini.svg"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/intro/and-compact-dark.svg"><source media="(max-width: 760px)" srcset="assets/intro/and-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro/and-dark.svg"><img src="assets/intro/and.svg" alt=" and "></picture><a href="https://deskmate.cht.me/"><picture><source media="(max-width: 383px) and (prefers-color-scheme: dark)" srcset="assets/intro/deskmate-mini-dark.svg"><source media="(max-width: 383px)" srcset="assets/intro/deskmate-mini.svg"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/intro/deskmate-compact-dark.svg"><source media="(max-width: 760px)" srcset="assets/intro/deskmate-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro/deskmate-dark.svg"><img src="assets/intro/deskmate.svg" alt="DeskMate."></picture></a>
 </p>
 
-<div align="center">
-
-<a href="https://www.polyu.edu.hk/"><img src="assets/profile/hi-cht-polyu-v10.svg" alt="Hi, I'm CHT — The Hong Kong Polytechnic University" height="60" /></a>
-<img src="assets/profile/role-subtitle-v3.svg" alt="Product manager · Interest-driven developer" height="34" />
-
-</div>
-
-<br>
-
-<a href="https://cht.me"><img src="assets/profile/cht-me-tdot-v15.svg" alt="t" width="52" height="52" /></a> <a href="https://github.com/bycht/sleepclaw"><img src="assets/sleepclaw/red-owl-vector-animated.svg" alt="SleepClaw" height="52" /></a> &nbsp; <a href="https://deskmate.cht.me"><img src="assets/deskmate/deskmate-animated.svg" alt="DeskMate" width="52" height="52" /></a>
+<p align="left">
+  <a href="https://cht.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/home-dark.svg"><img src="assets/intro/home.svg" alt="https://cht.me"></picture></a>
+</p>
